@@ -1,0 +1,19 @@
+# Virtual environment
+../virtual/
+venv/
+ENV/
+
+# Python cache
+*.pyc
+__pycache__/
+
+# Database
+db.sqlite3
+
+# Migrations (optional)
+*/migrations/
+
+# IDE files
+.vscode/
+*.swp
+
